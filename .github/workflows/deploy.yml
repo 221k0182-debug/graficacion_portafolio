@@ -1,0 +1,65 @@
+﻿name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: 'Unidad-4/AA Proyecto de asignatura/package-lock.json'
+
+      - name: Install dependencies
+        run: npm ci
+        working-directory: Unidad-4/AA Proyecto de asignatura
+
+      - name: Build Unidad 4
+        run: npm run build
+        working-directory: Unidad-4/AA Proyecto de asignatura
+
+      - name: Prepare complete site
+        run: |
+          mkdir -p _site
+          cp index.html _site/
+          cp -R CSS Unidad-1 Unidad-2 Unidad-3 _site/
+          mkdir -p "_site/Unidad-4/AA Proyecto de asignatura"
+          cp -R "Unidad-4/AA Proyecto de asignatura/dist/." "_site/Unidad-4/AA Proyecto de asignatura/"
+          touch _site/.nojekyll
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

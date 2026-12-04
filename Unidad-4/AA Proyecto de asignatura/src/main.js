@@ -286,8 +286,8 @@ function createAcademicTotem() {
   drawPanel();
   const loader = new THREE.TextureLoader();
   const logoFiles = [
-    { url: '/logo-instituto.webp', x: 95, y: 285, w: 365, h: 220 },
-    { url: '/logo-carrera.webp', x: 540, y: 285, w: 365, h: 220 }
+    { url: `${import.meta.env.BASE_URL}logo-instituto.webp`, x: 95, y: 285, w: 365, h: 220 },
+    { url: `${import.meta.env.BASE_URL}logo-carrera.webp`, x: 540, y: 285, w: 365, h: 220 }
   ];
   let loaded = 0;
   logoFiles.forEach((item) => {
