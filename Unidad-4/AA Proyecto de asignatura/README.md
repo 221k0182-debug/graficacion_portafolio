@@ -1,13 +1,13 @@
 # CENTRO DE DATOS Y CIBERSEGURIDAD
- 
-Asignatura: Graficación 
-Tema: Entornos Virtuales Interactivos 3D
-Evidencia de Aprendizaje: AA Proyecto de asignatura
-Profesor:MTI. Paloma Gongora Sabido
-Alumno (s): Kelvin Baltazar Pino Ake 
-Carrera: Ingeniería en Sistemas Computacionales
-Instituto: Tecnológico Nacional de México Instituto Tecnológico Superior de Felipe Carrillo Puerto 
-(ISC-3A)
+### ENTORNO VIRTUAL INTERACTIVO 3D
+
+**Instituto Tecnológico Superior de Felipe Carrillo Puerto**
+**CARRERA:** Ingeniería en Sistemas Computacionales
+**ASIGNATURA:** Graficación
+**TEMA:** Entornos Virtuales Interactivos 3D
+**DOCENTE:** MTI. Paloma Góngora Sabido
+**ALUMNO:** Kelvin Baltazar Pino Ake
+**GRUPO:** ISC-3A
 
 ---
 
