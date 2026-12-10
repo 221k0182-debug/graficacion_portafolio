@@ -1,13 +1,13 @@
 # CENTRO DE DATOS Y CIBERSEGURIDAD
 ### ENTORNO VIRTUAL INTERACTIVO 3D
 
-**Instituto Tecnológico Superior de Felipe Carrillo Puerto**
-**CARRERA:** Ingeniería en Sistemas Computacionales
-**ASIGNATURA:** Graficación
-**TEMA:** Entornos Virtuales Interactivos 3D
-**DOCENTE:** MTI. Paloma Góngora Sabido
-**ALUMNO:** Kelvin Baltazar Pino Ake
-**GRUPO:** ISC-3A
+- **Instituto Tecnológico Superior de Felipe Carrillo Puerto**
+- **Carrera:** Ingeniería en Sistemas Computacionales
+- **Asignatura:** Graficación
+- **Tema:** Entornos Virtuales Interactivos 3D
+- **Docente:**  MTI. Paloma Góngora Sabido
+- **Alumno:** Kelvin Baltazar Pino Ake
+- **Grupo:** ISC-3A
 
 ---
 
