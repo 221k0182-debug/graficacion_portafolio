@@ -102,17 +102,17 @@ El proyecto cuenta con tres estaciones principales, cada una relacionada con un 
 ### Estación 1. Infraestructura de red
 
 Esta estación está identificada como **Infraestructura de red** y muestra equipos de servidores dentro del centro de datos. Permite conocer algunos de los elementos que forman parte de la infraestructura tecnológica.
-![Infraestructura de red](./imagenes/estacion-1.png)
+![Infraestructura de red](./imagenes/estacion%201.png)
 
 ### Estación 2. Computación en la nube
 
 Esta estación está identificada como **Computación en la nube** y forma parte del recorrido virtual. Está relacionada con el almacenamiento y procesamiento de información mediante servicios en la nube.
-![Computación en la nube](./imagenes/estacion-2.png)
+![Computación en la nube](./imagenes/estacion%202.png)
 
 ### Estación 3. Ciberseguridad
 
 Esta estación está identificada como **Ciberseguridad** y presenta otro espacio del centro de datos. Su temática está relacionada con la protección de la información y los elementos tecnológicos utilizados para mantener la seguridad de los datos.
-![Ciberseguridad](./imagenes/estacion-3.png)
+![Ciberseguridad](./imagenes/estacion%203.png)
 
 ---
 
